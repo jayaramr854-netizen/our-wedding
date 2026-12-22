@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nimal & Sara's Wedding</title>
+<style>
+  body{margin:0;font-family:Georgia,serif;text-align:center;background:#faf6ef;color:#4a3b2a}
+  section{padding:40px 20px}
+  img{width:100%;max-width:500px;border-radius:200px 200px 0 0}
+  a{display:inline-block;margin:8px;padding:12px 24px;background:#a8864f;color:#fff;text-decoration:none;border-radius:30px}
+</style>
+</head>
+<body>
+<section>
+  <p>Together with their families</p>
+  <h1>Nimal & Sara</h1>
+  <img src="couple.jpg" alt="The couple">
+  <h2>22 March 2027, 6.00 PM</h2>
+  <p>Venue name, City</p>
+  <h3 id="days"></h3>
+  <a href="https://maps.google.com">View map</a>
+  <a href="https://forms.google.com">RSVP</a>
+</section>
+<script>
+  const left = Math.ceil((new Date("2027-03-22T18:00") - new Date()) / 86400000);
+  document.getElementById("days").textContent = left > 0 ? left + " days to go" : "";
+</script>
+</body>
+</html>
